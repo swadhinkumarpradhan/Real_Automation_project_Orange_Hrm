@@ -1,0 +1,15 @@
+selenium==4.25.0
+pytest==8.3.3
+pytest-html==4.1.1
+pytest-xdist==3.6.1
+webdriver-manager==4.0.2
+openpyxl==3.1.5
+configparser==7.1.0
+allure-pytest==2.13.5
+requests==2.32.3
+pandas==2.2.3
+Faker==30.1.0
+openpyxl==3.1.5
+pytest-html
+allure-pytest
+pytest-rerunfailures
